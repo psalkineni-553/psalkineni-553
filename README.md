@@ -18,5 +18,6 @@ Python · SQL · dbt · Apache Airflow · BigQuery · PostgreSQL · DuckDB · Po
 - **xCommand Cloud** - n8n workspace rental platform (FastAPI, Docker/Traefik provisioning, Stripe, Prometheus/Grafana)
 
 ## Connect
+- Portfolio: https://pavansalkineni.vercel.app
 - LinkedIn: https://www.linkedin.com/in/pavan-kumar-salkineni-2b4481227
 - Email: psalkineni@gmail.com
